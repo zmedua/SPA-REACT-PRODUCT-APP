@@ -1,0 +1,25 @@
+.navbar {
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+
+}
+
+.navbar-links {
+display: flex;
+gap: 1rem;
+}
+
+.navbar a {
+color: white;
+font-weight: bold;
+transition: 0.3s;
+}
+
+.nabbar a:hover {
+    color: #fbbf24
+}
